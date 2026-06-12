@@ -1,0 +1,817 @@
+:root{
+    --primary-color: #41240e;
+    --secondary-color: #f3d49a;
+    --accent-color: #9c904d;
+    --page-background: #f5f5f5;
+    --text-color: #6B4F3A;
+
+    /* Gradient colours */
+    --gradient-start: #F5E6CC;
+    --gradient-end: #f3d49a;
+}
+
+html, body {
+    scroll-behavior: smooth;
+    font-family: 'Arial', sans-serif;
+    background-color: var(--page-background);
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    overflow-x: hidden;
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing: inherit;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+/* ========
+    Header
+   ======== */
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 999;
+    background: radial-gradient(circle at top left, var(--gradient-start), var(--gradient-end));
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.logo img{
+    margin-left: 30px;
+    padding-top: 5px;
+    height: 50px;
+    width: auto;
+}
+
+.navigation ul{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.navigation a{
+    text-decoration: none;
+    padding: 10px;
+    color: var(--text-color);
+    font-weight: bold;
+    border-left: 1px solid var(--accent-color);
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    transition: color 0.3s;
+}
+
+.navigation a:hover{
+    color: #a17f63;
+}
+
+/* ========
+    Banner 
+   ======== */
+
+.banner{
+    min-height: 60vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    background-image: url('https://kinghorse.com.br/wp-content/uploads/2016/11/comida-caipira.jpg');
+    background-size: cover;
+    border-top: 2px solid var(--text-color);
+    border-bottom: 2px solid var(--text-color);
+}
+
+.full-logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f1f1f1be;
+    margin-top: 70px;
+    width: 100%;
+    min-height: 100px;
+}
+
+.banner p{
+    display: flex;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    background-color: #0000008c;
+    width: 100%;
+    font-weight: bold;
+    font-size: large;
+    text-shadow: 1px 1px 2px #000000cc;
+}
+
+/* ===========
+    Sobre Nós 
+   =========== */
+
+.sobre-nos{
+    margin-top: 5px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at top, var(--gradient-start), var(--gradient-end));
+    text-shadow: 1px 1px 2px #0000004d;
+    border-top: 2px solid var(--text-color);
+    border-bottom: 2px solid var(--text-color);
+}
+
+.sobre-nos h2{
+    display: flex;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    gap: 10px;
+    color: var(--primary-color);
+    font-size: 40px;
+    margin: 10px;
+}
+
+.sobre-nos h2::before, .sobre-nos h2::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    width: 200px;
+    background: linear-gradient(to right, transparent, var(--accent-color), transparent);
+}
+
+.sobre-nos p{
+    color: var(--text-color);
+    text-align: center;
+    font-size: 18px;
+    max-width: 80%;
+}
+
+.sobre-nos-galeria{
+    display: flex;
+    margin-top: 5px;
+}
+
+.item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    gap: 10px;
+    padding: 0 20px;
+}
+
+.item:not(:last-child)::after{
+    content: "";
+    position: absolute;
+    right: -39px;
+    top: 44%;
+    transform: translateY(-50%);
+    width: 1px;
+    height: 90%;
+    background: linear-gradient(to top, transparent, var(--accent-color), transparent);
+}
+
+.item img{
+    border: 1px solid var(--text-color);
+    border-radius: 10px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 1);
+}
+
+.item figcaption{
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* ===============
+    Nossos Pratos 
+   =============== */
+
+.nossos-pratos{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at bottom, var(--gradient-start), var(--gradient-end));
+}
+
+.nossos-pratos h2{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    position: relative;
+    color: var(--primary-color);
+    font-size: 40px;
+    text-shadow: 1px 1px 2px #0000004d;
+}
+
+.nossos-pratos p{
+    color: var(--text-color);
+    font-size: 18px;
+    text-shadow: 1px 1px 2px #0000004d;
+}
+
+.nossos-pratos h2::before, .nossos-pratos h2::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    max-width: 200px;
+    background: linear-gradient(to right, transparent, var(--accent-color), transparent);
+}
+
+/* Nossos Pratos - Carrossel */
+
+.carousel-container {
+    display: flex;
+    width: 100%;
+    max-width: 1200px;
+    margin: 40px auto;
+    gap: 60px;
+    align-items: center;
+}
+
+.slider-wrapper-img {
+    flex: 1.2;
+    position: relative;
+    width: 100%;
+}
+
+.slider-images {
+    width: 100%;
+    height: 400px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: 0 12px 32px rgba(0,0,0,0.15);
+}
+
+.slide-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.6s ease-in-out;
+    z-index: 1;
+}
+
+.slide-img.active {
+    opacity: 1;
+    z-index: 2;
+}
+
+.arrow-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(4px);
+    color: white;
+    border: none;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    font-size: 18px;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.arrow-btn:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+.prev-btn { left: 15px; }
+.next-btn { right: 15px; }
+
+.slider-dots {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.dot {
+    width: 10px;
+    height: 10px;
+    background-color: #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.dot.active {
+    background-color: var(--accent-color);
+    transform: scale(1.2);
+}
+
+.slider-info-container {
+    flex: 1;
+    position: relative;
+    min-height: 250px;
+    text-align: left;
+    width: 100%;
+}
+
+.slide-info {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(20px);
+    transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+}
+
+.slide-info h3 {
+    color: var(--primary-color);
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.slide-info.active {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.scroll-reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.scroll-reveal.appear {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.btn-pedido {
+    background-color: var(--accent-color);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-pedido:hover {
+    background-color: #756a2a;
+}
+
+/* ===================
+    Coxinha de Queijo
+   =================== */
+
+.tag {
+    background-color: #2e6930;
+    color: white;
+    padding: 4px 12px;
+    font-size: 12px;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: 20px;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.destaque-regional {
+    background: var(--gradient-end);
+    padding: 60px 20px;
+}
+
+.destaque-container {
+    display: flex;
+    max-width: 900px;
+    margin: 0 auto;
+    align-items: center;
+    gap: 50px;
+}
+
+.destaque-info {
+    flex: 1;
+    text-align: end;
+}
+
+.destaque-img {
+    flex: 1;
+}
+
+.destaque-img img {
+    width: 100%;
+    height: auto;
+    max-height: 350px;
+    object-fit: contain;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* =================
+    WhatsApp Button
+   ================= */
+
+.whatsapp-button{
+    position: fixed;
+    bottom: 20px;
+    right: 30px;
+}
+
+#whatsapp-icon{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: filter 0.3s;
+}
+
+#whatsapp-icon:hover{
+    filter: brightness(0.8);
+    cursor: pointer;
+}
+
+/* ========
+    Footer
+   ======== */
+
+footer{
+    min-height: 220px;
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    border-top: 2px solid var(--primary-color);
+    background: radial-gradient(circle at top left, var(--gradient-start), var(--gradient-end), var(--gradient-start));
+}
+
+.contato{
+    text-align: center;
+}
+
+.contato h2{
+    color: var(--primary-color);
+    font-size: 24px;
+}
+
+.redes-sociais{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.redes-sociais h2{
+    color: var(--primary-color);
+    font-size: 24px;
+}
+
+.social-icons{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+#facebook, #instagram, #twitter {
+    width: 50px;
+    height: 50px;
+    border-radius: 5px;
+}
+
+.copyright{
+    color: var(--text-color);
+    text-align: center;
+}
+
+/* =========
+    CONTATO 
+   ========= */
+
+/* Info Contato */
+
+.info-contato {
+    margin: 5px 0;
+    padding-top: 90px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: radial-gradient(circle, var(--gradient-start), var(--gradient-end));
+    border-top: 2px solid var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.info-contato h1{
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 20px;
+    position: relative;
+    color: var(--primary-color);
+    font-size: 40px;
+    text-shadow: 1px 1px 2px #0000004d;
+}
+
+.info-contato h1::before, .info-contato h1::after{
+    content: "";
+    flex: 1;
+    height: 1px;
+    width: 200px;
+    background: linear-gradient(to right, transparent, var(--accent-color), transparent);
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+form input, form textarea{
+    width: 300px;
+    padding: 10px;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+form button{
+    background-color: #6B4F3A;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+form button:hover{
+    background-color: #a57853;
+}
+
+form label, 
+form input, 
+form textarea, 
+form button {
+    opacity: 0;
+    transform: translateY(15px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+form.appear label, 
+form.appear input, 
+form.appear textarea, 
+form.appear button {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+form.appear > *:nth-child(1) { transition-delay: 0.1s; } /* Label Nome */
+form.appear > *:nth-child(2) { transition-delay: 0.2s; } /* Input Nome */
+form.appear > *:nth-child(3) { transition-delay: 0.3s; } /* Label E-mail */
+form.appear > *:nth-child(4) { transition-delay: 0.4s; } /* Input E-mail */
+form.appear > *:nth-child(5) { transition-delay: 0.5s; } /* Label Telefone */
+form.appear > *:nth-child(6) { transition-delay: 0.6s; } /* Input Telefone */
+form.appear > *:nth-child(7) { transition-delay: 0.7s; } /* Label Mensagem */
+form.appear > *:nth-child(8) { transition-delay: 0.8s; } /* Textarea Mensagem */
+form.appear > *:nth-child(9) { transition-delay: 0.9s; } /* Botão Enviar */
+
+/* =============================
+    MEDIA QUERY (Mobile/Tablet)
+   ============================= */
+
+@media screen and (max-width: 768px) {
+    /* ========
+        Header
+       ======== */
+
+    header {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        padding: 5px 10px;
+        height: 70px;
+    }
+
+    header .logo a img {
+        margin-left: 10px;
+        margin-right: 10px;
+        width: auto;
+    }
+
+    /* =====
+        Nav
+       ===== */
+
+    .navigation ul {
+        display: flex;
+        flex-direction: row;
+        gap: 0px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    .navigation ul li a {
+        font-size: 14px;
+        padding: 5px 8px;
+    }
+    
+    .navigation ul li {
+        border-left: none !important;
+    }
+
+    /* ========
+        Banner
+       ======== */
+
+    .banner img {
+        max-width: 80%;
+        height: auto;
+    }
+
+    .banner h1, 
+    .nossos-pratos h2, 
+    .info-contato h1 {
+        font-size: 28px;
+    }
+
+    .banner p {
+        min-height: 10px;
+        font-size: 14px;
+    }
+
+    /* ======
+        Deco
+       ====== */
+    
+    .sobre-nos h2::before, .sobre-nos h2::after,
+    .nossos-pratos h2::before, .nossos-pratos h2::after,
+    .info-contato h1::before, .info-contato h1::after {
+        display: none;
+    }
+
+    /* ===========
+        Sobre-nos
+       =========== */
+    
+    .sobre-nos-galeria {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .item:not(:last-child)::after{
+        display: none;
+    }
+
+    .item{
+        text-align: center;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .item img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .item figcaption {
+        font-size: 14px;
+    }
+
+    /* ===============
+        Nossos Pratos
+       =============== */
+
+    .nossos-pratos p{
+        text-align: center;
+        min-width: 80%;
+    }
+
+    .carousel-container {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 20px;
+    }
+
+    .slider-wrapper-img, 
+    .slider-info-container {
+        flex: 1;
+        width: 100%;
+    }
+
+    .slider-images {
+        height: 280px;
+    }
+
+    .slider-info-container {
+        text-align: center;
+        min-height: auto;
+        position: relative;
+    }
+
+    .slide-info {
+        position: relative; 
+        transform: translateY(0);
+        display: none;
+        opacity: 0;
+        transition: opacity 0.4s ease-in-out;
+    }
+
+    .slide-info.active {
+        display: block;
+        opacity: 1;
+        visibility: visible;
+    }
+
+    .destaque-container {
+        flex-direction: column-reverse;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    /* ==========
+        Destaque
+       ========== */
+
+    .destaque-info{
+        text-align: center;
+    }
+
+    form input, form textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .info-contato {
+        padding: 80px 20px 20px 20px;
+    }
+
+    .info-contato p {
+        text-align: center;
+    }
+
+    /* =================
+        WhatsApp Button
+       ================= */
+
+    .whatsapp-button{
+        bottom: 15px;
+        right: 15px;
+    }
+
+    /* ========
+        Footer
+       ======== */
+
+    footer {
+        display: block;
+        height: auto;
+        width: 100%;
+    }
+
+    .social-icons {
+        flex-direction: row;
+        gap: 5px;
+    }
+
+    #instagram, #facebook, #twitter {
+        height: 40px;
+        width: 40px;
+    }
+
+    .copyright {
+        align-items: center;
+        justify-content: center;
+    }
+}

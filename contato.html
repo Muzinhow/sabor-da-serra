@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Sabor da Serra | Contate-nos</title>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html"><img src="assets/Logo_icon.png" alt="Sabor da Serra" height="50"></a>
+        </div>
+        
+        <nav class="navigation">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="info-contato">
+        <h1>Contate-nos</h1>
+        <p>Ficou alguma dúvida? Entre em contato conosco! Preencha o formulário abaixo:</p>
+
+        <form action="" class="scroll-reveal">
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" name="nome" placeholder="Nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" placeholder="E-mail" required>
+
+            <label for="telefone">Telefone:</label>
+            <input type="tel" id="telefone" name="telefone" placeholder="Telefone" required pattern="[0-9]{10,11}">
+
+            <label for="mensagem">Mensagem:</label>
+            <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui..." required maxlength="400"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </main>
+
+    <footer>
+        <section class="contato">
+            <h2>Contato</h2>
+            <p>Endereço: Rua das Flores, 123 - Jundiaí, SP</p>
+            <p>Telefone: (11) 1234-5678</p>
+            <p>Email: contato@sabordaserra.com.br</p>
+        </section>
+
+        <section class="redes-sociais">
+            <h2>Redes Sociais</h2>
+            <p>Siga-nos nas redes sociais para ficar por dentro das novidades e promoções!</p>
+            <div class="social-icons">
+                <a href="#"><img id="facebook" src="assets/favicon/facebook-icon.svg" alt="Facebook" height="50"></a>
+                <a href="#"><img id="instagram" src="assets/favicon/instagram-icon.svg" alt="Instagram" height="50"></a>
+                <a href="#"><img id="twitter" src="assets/favicon/twitter-icon.svg" alt="Twitter" height="50"></a>
+            </div>
+        </section>
+
+        <section class="copyright">
+            <p>&copy; 2026 Sabor da Serra. Todos os direitos reservados.</p>
+        </section>
+    </footer>
+
+    <script src="js/index.js" defer></script>
+</body>
+</html>
