@@ -31,7 +31,7 @@
             <input type="email" id="email" name="email" placeholder="E-mail" required>
 
             <label for="telefone">Telefone:</label>
-            <input type="tel" id="telefone" name="telefone" placeholder="Telefone" required pattern="[0-9]{10,11}">
+            <input type="tel" id="telefone" name="telefone" placeholder="Telefone" autocomplete="off" onkeyup="maskTelefone();">
 
             <label for="mensagem">Mensagem:</label>
             <textarea id="mensagem" name="mensagem" placeholder="Digite sua mensagem aqui..." required maxlength="400"></textarea>

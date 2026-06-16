@@ -1,6 +1,7 @@
 const whatsappButton = document.querySelector('.whatsapp-button');
 const form = document.querySelector('form');
 const emailInput = document.getElementById('email');
+const telefoneInput = document.getElementById('telefone');
 
 // Evita que o navegador tente restaurar a posição de rolagem ao recarregar a página
 if (history.scrollRestoration) {
@@ -87,6 +88,30 @@ if (form) {
                 emailInput.setCustomValidity("");
             }
         });
+    }
+
+    if (telefoneInput) {
+        const validateTelefone = () => {
+            const telefonePattern = /^\d{10,11}$/;
+            if (!telefonePattern.test(telefoneInput.value)) {
+                telefoneInput.setCustomValidity("Por favor, insira um número de telefone válido (apenas dígitos).");
+            } else {
+                telefoneInput.setCustomValidity("");
+            }
+        };
+
+        telefoneInput.addEventListener('input', validateTelefone);
+        telefoneInput.addEventListener('blur', validateTelefone);
+    }
+
+    function maskTelefone(){
+        let value = telefoneInput.value.replace(/\D/g, '');
+        if (value.length > 10) {
+            value = value.replace(/^(\d{2})(\d{1})(\d{4})(\d{4}).*/, '($1) $2 $3-$4');
+        } else {
+            value = value.replace(/^(\d{2})(\d{4})(\d{4}).*/, '($1) $2-$3');
+        }
+        telefoneInput.value = value;
     }
 
     form.addEventListener('submit', (e) => {
