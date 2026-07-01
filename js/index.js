@@ -1,5 +1,3 @@
-const whatsappButton = document.querySelector('.whatsapp-button');
-const form = document.querySelector('form');
 const emailInput = document.getElementById('email');
 const telefoneInput = document.getElementById('telefone');
 
